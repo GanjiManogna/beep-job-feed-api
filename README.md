@@ -107,3 +107,10 @@ Manogna Ganji
 Portfolio: https://manognaganji.vercel.app/
 
 GitHub: https://github.com/GanjiManogna
+
+## Live Deployment
+
+- Production API: https://beep-job-feed-api-tau.vercel.app/
+- Swagger UI: https://beep-job-feed-api-tau.vercel.app/docs
+- Example search: https://beep-job-feed-api-tau.vercel.app/jobs?city=Pune&q=analyst
+- Health check: https://beep-job-feed-api-tau.vercel.app/health
